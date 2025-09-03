@@ -14,7 +14,7 @@ async function deleteRetweets(limit: number) {
 	});
 	const page = await context.newPage();
 
-	await page.goto('https://x.com/925_grind');
+	await page.goto('https://x.com/john_doe');
 	await page.waitForTimeout(3000);
 
 	let deleted = 0;

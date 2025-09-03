@@ -14,7 +14,7 @@ async function unlikeTweets(limit: number) {
 	});
 	const page = await context.newPage();
 
-	await page.goto('https://x.com/925_grind/likes');
+	await page.goto('https://x.com/john_doe/likes');
 	await page.waitForTimeout(3000);
 
 	let unliked = 0;
