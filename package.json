@@ -1,0 +1,29 @@
+{
+  "name": "x_purge",
+  "version": "1.0.0",
+  "description": "X Purge",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm i",
+    "setup-chromium": "npx playwright install chromium",
+    "save-session": "ts-node save_session.ts",
+    "set-username": "npx ts-node set_username.ts",
+    "purge": "ts-node purge.ts",
+    "delete": "ts-node delete.ts",
+    "delete-replies": "ts-node delete_replies.ts",
+    "delete-retweets": "ts-node delete_retweets.ts",
+    "delete-likes": "ts-node delete_likes.ts"
+  },
+  "keywords": [],
+  "author": "asc33nzio",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "playwright": "^1.55.0",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "typescript": "^5.9.2"
+  }
+}
