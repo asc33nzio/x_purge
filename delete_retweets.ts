@@ -45,8 +45,8 @@ async function deleteRetweets(limit: number) {
 			for (const tweet of tweets) {
 				if (deleted >= limit || shouldStop) break;
 
-				const id = await tweet.getAttribute('data-tweet-id');
-				const key = id || (await tweet.innerText()).slice(0, 50);
+				const id = (await tweet.getAttribute('data-tweet-id')) || crypto.randomUUID();
+				const key = id;
 
 				if (processedTweets.has(key)) continue;
 				processedTweets.add(key);

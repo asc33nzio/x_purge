@@ -44,7 +44,7 @@ async function unlikeTweets(limit: number) {
 			for (const tweet of tweets) {
 				if (unliked >= limit || shouldStop) break;
 
-				const key = (await tweet.getAttribute('data-tweet-id')) || (await tweet.innerText()).slice(0, 50);
+				const key = (await tweet.getAttribute('data-tweet-id')) || crypto.randomUUID();
 				if (processed.has(key)) continue;
 				processed.add(key);
 				foundNew = true;
